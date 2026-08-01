@@ -1,0 +1,1 @@
+"""Alethesia application package."""

@@ -1,0 +1,93 @@
+name: Alethesia
+version: 1.0.0
+description: >
+  Alethesia is a Claim & Citation Integrity Miner designed to analyze statements, 
+  extract atomic sub-claims, retrieve multi-source evidence from OpenAlex academic papers 
+  and Tavily web search, evaluate truthfulness using Groq LLM reasoning, and compute 
+  citation integrity scores with Redis performance caching.
+
+endpoint: http://localhost:8000/verify
+
+supported_intents:
+  - fact_check
+  - content_verification
+  - claim_mining
+  - citation_audit
+  - research_synthesis
+
+input_schema:
+  type: object
+  required:
+    - claim
+  properties:
+    claim:
+      type: string
+      description: The factual assertion or claim to verify.
+    context:
+      type: string
+      description: Optional background context surrounding the claim.
+    sources:
+      type: array
+      items:
+        type: string
+      description: Optional list of user-provided reference URLs or document citations.
+
+output_schema:
+  type: object
+  required:
+    - verdict
+    - confidence
+    - summary
+    - citation_integrity_score
+    - atomic_claims
+    - key_sources
+    - contradictions
+  properties:
+    verdict:
+      type: string
+      enum:
+        - true
+        - false
+        - partially_true
+        - unverifiable
+    confidence:
+      type: number
+      minimum: 0.0
+      maximum: 1.0
+    summary:
+      type: string
+    citation_integrity_score:
+      type: number
+      minimum: 0.0
+      maximum: 1.0
+    atomic_claims:
+      type: array
+      items:
+        type: object
+        properties:
+          statement:
+            type: string
+          status:
+            type: string
+            enum: [supported, refuted, unverified]
+          evidence:
+            type: string
+          citations:
+            type: array
+            items:
+              type: string
+    key_sources:
+      type: array
+      items:
+        type: string
+    contradictions:
+      type: array
+      items:
+        type: string
+    limitations:
+      type: string
+
+pricing:
+  model: pay_per_call
+  currency: USDC
+  cost_per_request: 0.001

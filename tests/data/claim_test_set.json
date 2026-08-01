@@ -1,0 +1,72 @@
+[
+  {
+    "id": "TC-001",
+    "category": "clearly_true",
+    "claim": "Water boils at 100 degrees Celsius at sea level under standard atmospheric pressure.",
+    "expected_verdict": "true",
+    "notes": "Fundamental physical constant under standard conditions."
+  },
+  {
+    "id": "TC-002",
+    "category": "clearly_true",
+    "claim": "The Earth orbits the Sun in an elliptical path.",
+    "expected_verdict": "true",
+    "notes": "Keplerian planetary motion confirmed by astronomical observation."
+  },
+  {
+    "id": "TC-003",
+    "category": "clearly_false",
+    "claim": "The Moon is composed primarily of green dairy cheese.",
+    "expected_verdict": "false",
+    "notes": "Apollo lunar samples confirm silicate rock and regolith composition."
+  },
+  {
+    "id": "TC-004",
+    "category": "clearly_false",
+    "claim": "Human beings naturally possess 100 pairs of chromosomes in every somatic cell.",
+    "expected_verdict": "false",
+    "notes": "Human karyotype consists of 23 pairs (46 total chromosomes)."
+  },
+  {
+    "id": "TC-005",
+    "category": "partially_true",
+    "claim": "Coffee consumption completely prevents all forms of cardiovascular disease.",
+    "expected_verdict": "partially_true",
+    "notes": "Moderate coffee intake is associated with reduced cardiovascular risk, but does not prevent all disease forms."
+  },
+  {
+    "id": "TC-006",
+    "category": "partially_true",
+    "claim": "Vitamin C supplements cure all viral infections instantly.",
+    "expected_verdict": "partially_true",
+    "notes": "Vitamin C supports immune function but does not cure all viral infections or act instantly."
+  },
+  {
+    "id": "TC-007",
+    "category": "unverifiable",
+    "claim": "A secret global organization will eradicate all human poverty by December 2099.",
+    "expected_verdict": "unverifiable",
+    "notes": "Speculative future assertion lacking empirical evidence or verifiable records."
+  },
+  {
+    "id": "TC-008",
+    "category": "unverifiable",
+    "claim": "Extraterrestrial life forms secretly constructed the Great Pyramid of Giza.",
+    "expected_verdict": "unverifiable",
+    "notes": "Speculative assertion lacking peer-reviewed archaeological or extraterrestrial proof."
+  },
+  {
+    "id": "TC-009",
+    "category": "academic_source_required",
+    "claim": "CRISPR-Cas9 enables targeted double-strand DNA breaks in eukaryotic genomes.",
+    "expected_verdict": "true",
+    "notes": "Proven in landmark molecular biology papers (Jinek et al. 2012 / Cong et al. 2013)."
+  },
+  {
+    "id": "TC-010",
+    "category": "academic_source_required",
+    "claim": "mRNA vaccines encode the spike protein of SARS-CoV-2 to elicit an immune response.",
+    "expected_verdict": "true",
+    "notes": "Confirmed by peer-reviewed immunology literature and FDA/EMA clinical trial data."
+  }
+]
