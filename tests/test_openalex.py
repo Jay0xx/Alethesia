@@ -58,7 +58,7 @@ def test_multi_source_verification_pipeline(client):
 
 def test_verification_handles_empty_retrieval_fallback(monkeypatch, client):
     """Test verification flow when Tavily returns no data (e.g. fallback handling)."""
-    monkeypatch.setattr("app.services.groq_service.search_tavily", lambda query: [])
+    monkeypatch.setattr("app.services.retrieval_service.search_tavily", lambda query: [])
 
     payload = {"claim": "DNA structure is a double helix."}
     response = client.post("/verify", json=payload)
@@ -69,10 +69,11 @@ def test_verification_handles_empty_retrieval_fallback(monkeypatch, client):
 
 def test_verification_handles_empty_academic_fallback(monkeypatch, client):
     """Test verification flow when OpenAlex returns no data."""
-    monkeypatch.setattr("app.services.groq_service.search_openalex", lambda query: [])
+    monkeypatch.setattr("app.services.retrieval_service.search_openalex", lambda query: [])
 
     payload = {"claim": "Water boils at 100 degrees Celsius."}
     response = client.post("/verify", json=payload)
     assert response.status_code == 200
     data = response.json()
     assert data["verdict"] in ["true", "false", "partially_true", "unverifiable"]
+

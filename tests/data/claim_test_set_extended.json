@@ -1,0 +1,114 @@
+[
+  {
+    "id": "TC-EXT-001",
+    "category": "clearly_true",
+    "claim": "Water boils at 100 degrees Celsius at sea level under standard atmospheric pressure.",
+    "expected_verdict": "true",
+    "notes": "Fundamental physical constant under standard conditions."
+  },
+  {
+    "id": "TC-EXT-002",
+    "category": "clearly_true",
+    "claim": "Penicillin was discovered by Alexander Fleming in 1928 at St. Mary's Hospital London.",
+    "expected_verdict": "true",
+    "notes": "Well-documented historical medical discovery."
+  },
+  {
+    "id": "TC-EXT-003",
+    "category": "misconception_false",
+    "claim": "The Great Wall of China is easily visible from low Earth orbit with the unaided human eye.",
+    "expected_verdict": "false",
+    "notes": "Common misconception debunked by astronauts and NASA imagery."
+  },
+  {
+    "id": "TC-EXT-004",
+    "category": "misconception_false",
+    "claim": "Human beings only utilize 10% of their total brain capacity during normal cognitive activity.",
+    "expected_verdict": "false",
+    "notes": "Neuroimaging (fMRI/PET) confirms virtually all brain regions are active throughout the day."
+  },
+  {
+    "id": "TC-EXT-005",
+    "category": "misconception_false",
+    "claim": "The Moon is composed primarily of green dairy cheese.",
+    "expected_verdict": "false",
+    "notes": "Apollo lunar samples confirm silicate rock and regolith composition."
+  },
+  {
+    "id": "TC-EXT-006",
+    "category": "biomedical_true",
+    "claim": "CRISPR-Cas9 enables targeted double-strand DNA breaks in eukaryotic genomes.",
+    "expected_verdict": "true",
+    "notes": "Landmark molecular biology discovery (Jinek et al. 2012 / Cong et al. 2013)."
+  },
+  {
+    "id": "TC-EXT-007",
+    "category": "biomedical_true",
+    "claim": "GLP-1 receptor agonists reduce major adverse cardiovascular events in adults with obesity or diabetes.",
+    "expected_verdict": "true",
+    "notes": "Confirmed by major cardiovascular outcome trials (SELECT, SUSTAIN-6, LEADER)."
+  },
+  {
+    "id": "TC-EXT-008",
+    "category": "biomedical_false",
+    "claim": "Hydroxychloroquine eliminates all viral replication in 100% of human COVID-19 clinical trials.",
+    "expected_verdict": "false",
+    "notes": "Randomized controlled trials (RECOVERY, SOLIDARITY) demonstrated no clinical efficacy against COVID-19."
+  },
+  {
+    "id": "TC-EXT-009",
+    "category": "partially_true",
+    "claim": "Coffee consumption completely prevents all forms of cardiovascular disease and guarantees immunity.",
+    "expected_verdict": "partially_true",
+    "notes": "Moderate intake is associated with reduced risk, but does not completely prevent or guarantee immunity."
+  },
+  {
+    "id": "TC-EXT-010",
+    "category": "partially_true",
+    "claim": "Vitamin C supplements cure all viral upper respiratory infections instantly upon ingestion.",
+    "expected_verdict": "partially_true",
+    "notes": "Supports immune function and slightly reduces cold duration, but does not cure all viruses instantly."
+  },
+  {
+    "id": "TC-EXT-011",
+    "category": "physics_true",
+    "claim": "Quantum entanglement permits correlated quantum state measurements violating Bell inequalities.",
+    "expected_verdict": "true",
+    "notes": "Nobel Prize in Physics 2022 (Aspect, Clauser, Zeilinger) experimental confirmation."
+  },
+  {
+    "id": "TC-EXT-012",
+    "category": "physics_false",
+    "claim": "Quantum entanglement enables instantaneous faster-than-light communication of information across space.",
+    "expected_verdict": "false",
+    "notes": "No-communication theorem proves entanglement cannot transmit classical information faster than c."
+  },
+  {
+    "id": "TC-EXT-013",
+    "category": "ai_computer_science",
+    "claim": "Transformer neural networks utilize multi-head self-attention to process sequence tokens in parallel without recurrence.",
+    "expected_verdict": "true",
+    "notes": "Landmark paper 'Attention Is All You Need' (Vaswani et al. 2017)."
+  },
+  {
+    "id": "TC-EXT-014",
+    "category": "ai_computer_science",
+    "claim": "AlphaFold 2 predicts three-dimensional protein structures from amino acid sequences with high accuracy.",
+    "expected_verdict": "true",
+    "notes": "Demonstrated at CASP14 and published in Nature (Jumper et al. 2021)."
+  },
+  {
+    "id": "TC-EXT-015",
+    "category": "unverifiable",
+    "claim": "A secret artificial general intelligence model achieved sentience inside a clandestine subterranean laboratory in 2023.",
+    "expected_verdict": "unverifiable",
+    "notes": "Speculative unverified claim lacking empirical evidence or peer-reviewed records."
+  },
+  {
+    "id": "TC-EXT-016",
+    "category": "unverifiable",
+    "claim": "Extraterrestrial intelligence secretly constructed the Great Pyramid of Giza using anti-gravity acoustic resonance.",
+    "expected_verdict": "unverifiable",
+    "notes": "Speculative assertion lacking peer-reviewed archaeological or physical proof."
+  }
+]

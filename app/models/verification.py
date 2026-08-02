@@ -1,6 +1,21 @@
 from typing import Literal
 from pydantic import BaseModel, Field
 
+RelationshipType = Literal["supports", "partially_supports", "contradicts", "irrelevant", "outdated"]
+
+
+
+class EvidenceRelationship(BaseModel):
+    """Explicit relationship mapping between an atomic claim and a specific source reference."""
+
+    source_url: str = Field(..., description="URL or DOI identifier of the referenced source.")
+    relationship_type: RelationshipType = Field(
+        ..., description="Classification of evidence relationship: supports, partially_supports, contradicts, irrelevant, outdated."
+    )
+    explanation: str = Field(
+        default="", description="Specific explanation detailing how the source relates to the claim."
+    )
+
 
 class AtomicClaim(BaseModel):
     """Sub-claim derived from the main claim with fine-grained evidence and status."""
@@ -13,6 +28,11 @@ class AtomicClaim(BaseModel):
     citations: list[str] = Field(
         default_factory=list, description="URLs or reference citations backing the evidence."
     )
+    evidence_relationships: list[EvidenceRelationship] = Field(
+        default_factory=list,
+        description="Structured relationship classifications mapping this atomic claim to key sources.",
+    )
+
 
 
 class VerifyRequest(BaseModel):

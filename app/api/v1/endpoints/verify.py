@@ -3,7 +3,7 @@ from fastapi import APIRouter
 
 from app.models.verification import VerifyRequest, VerifyResponse
 from app.services.cache_service import get_cached_verification, set_cached_verification
-from app.services.groq_service import verify_claim_with_groq
+from app.services.groq_service import async_verify_claim_with_groq, verify_claim_with_groq
 
 logger = logging.getLogger("alethesia.api")
 router = APIRouter()
@@ -27,6 +27,8 @@ async def verify_claim(payload: VerifyRequest) -> VerifyResponse:
     # 2. Run full multi-source retrieval + Groq verification pipeline
     logger.info("[Verify Endpoint] Cache miss - executing multi-source verification pipeline.")
     response = verify_claim_with_groq(payload)
+
+
 
     # 3. Store result in Redis cache for subsequent duplicate requests
     if response and response.verdict != "unverifiable":

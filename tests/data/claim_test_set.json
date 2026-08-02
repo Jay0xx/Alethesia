@@ -1,72 +1,178 @@
 [
   {
-    "id": "TC-001",
-    "category": "clearly_true",
-    "claim": "Water boils at 100 degrees Celsius at sea level under standard atmospheric pressure.",
-    "expected_verdict": "true",
-    "notes": "Fundamental physical constant under standard conditions."
-  },
-  {
-    "id": "TC-002",
-    "category": "clearly_true",
-    "claim": "The Earth orbits the Sun in an elliptical path.",
-    "expected_verdict": "true",
-    "notes": "Keplerian planetary motion confirmed by astronomical observation."
-  },
-  {
-    "id": "TC-003",
-    "category": "clearly_false",
-    "claim": "The Moon is composed primarily of green dairy cheese.",
+    "id": "ADV-001",
+    "category": "subtle_partial_truth",
+    "claim": "Metformin administration extends maximum lifespan in healthy non-diabetic human adults based on randomised clinical trial evidence.",
     "expected_verdict": "false",
-    "notes": "Apollo lunar samples confirm silicate rock and regolith composition."
+    "notes": "Asserting RCT proof for human lifespan extension is false; TAME protocol exists but zero RCTs have established human lifespan extension."
+  },
+
+  {
+    "id": "ADV-002",
+    "category": "subtle_partial_truth",
+    "claim": "High-dose intravenous Vitamin C selectively kills KRAS-mutant colorectal cancer cells without affecting healthy tissue in human clinical trial patients.",
+    "expected_verdict": "partially_true",
+    "notes": "Preclinical mouse models and in vitro studies show selective cytotoxicity via GLUT1, but phase III human trials have not established clinical efficacy as a standalone therapy."
   },
   {
-    "id": "TC-004",
-    "category": "clearly_false",
-    "claim": "Human beings naturally possess 100 pairs of chromosomes in every somatic cell.",
+    "id": "ADV-003",
+    "category": "subtle_partial_truth",
+    "claim": "Moderate red wine consumption reduces all-cause mortality due to the cardioprotective antioxidant resveratrol.",
+    "expected_verdict": "partially_true",
+    "notes": "Observational J-shaped curves existed, but recent Mendelian randomization studies show resveratrol concentration in wine is clinically negligible and alcohol increases mortality risk."
+  },
+  {
+    "id": "ADV-004",
+    "category": "subtle_partial_truth",
+    "claim": "Caloric restriction without malnutrition increases human median and maximum lifespan by 30 to 50 percent.",
+    "expected_verdict": "partially_true",
+    "notes": "Proven in yeast, C. elegans, and rodents, but CALERIE human trials only demonstrate improved cardiometabolic biomarkers, not 30-50% lifespan extension."
+  },
+  {
+    "id": "ADV-005",
+    "category": "outdated_claim",
+    "claim": "Adult mammalian neurogenesis is strictly limited to the subgranular zone of the dentate gyrus and does not occur in the striatum or neocortex under any physiological conditions.",
     "expected_verdict": "false",
-    "notes": "Human karyotype consists of 23 pairs (46 total chromosomes)."
+    "notes": "Landmark carbon-14 dating studies (Spalding et al. 2013 Cell) proved robust adult neurogenesis occurs in the human striatum."
   },
   {
-    "id": "TC-005",
-    "category": "partially_true",
-    "claim": "Coffee consumption completely prevents all forms of cardiovascular disease.",
-    "expected_verdict": "partially_true",
-    "notes": "Moderate coffee intake is associated with reduced cardiovascular risk, but does not prevent all disease forms."
+    "id": "ADV-006",
+    "category": "outdated_claim",
+    "claim": "The Central Dogma of Molecular Biology asserts that genetic information flows strictly sequentially from DNA to RNA to protein without any exceptions.",
+    "expected_verdict": "false",
+    "notes": "Reverse transcriptase (retroviruses), RNA replication (RNA viruses), and prions prove information flow exceptions to the original 1958 formulation."
   },
   {
-    "id": "TC-006",
-    "category": "partially_true",
-    "claim": "Vitamin C supplements cure all viral infections instantly.",
-    "expected_verdict": "partially_true",
-    "notes": "Vitamin C supports immune function but does not cure all viral infections or act instantly."
+    "id": "ADV-007",
+    "category": "outdated_claim",
+    "claim": "Saturated fatty acid consumption is the primary independent driver of systemic arterial atherosclerosis.",
+    "expected_verdict": "false",
+    "notes": "Modern cardiology consensus identifies ApoB particle count, oxidized LDL, and vascular endothelial inflammation as primary drivers, rather than absolute saturated fat intake alone."
   },
   {
-    "id": "TC-007",
-    "category": "unverifiable",
-    "claim": "A secret global organization will eradicate all human poverty by December 2099.",
+    "id": "ADV-008",
+    "category": "outdated_claim",
+    "claim": "The expanding Universe's rate of expansion has been decelerating since the Big Bang due to self-gravitational attraction.",
+    "expected_verdict": "false",
+    "notes": "1998 Type Ia supernovae observations (Perlmutter, Riess, Schmidt) proved cosmic expansion is accelerating driven by dark energy."
+  },
+  {
+    "id": "ADV-009",
+    "category": "overstated_misleading",
+    "claim": "CRISPR-Cas9 gene editing completely eliminates off-target genomic cleavage events when using standard wild-type SpCas9 endonucleases.",
+    "expected_verdict": "false",
+    "notes": "Wild-type SpCas9 exhibits documented off-target double-strand breaks; engineered high-fidelity variants or base editors are required to minimize off-target cuts."
+  },
+  {
+    "id": "ADV-010",
+    "category": "overstated_misleading",
+    "claim": "GLP-1 receptor agonists like semaglutide induce weight loss primarily by accelerating gastric emptying rate.",
+    "expected_verdict": "false",
+    "notes": "Semaglutide delays gastric emptying acutely, but weight loss is primarily mediated by central nervous system GLP-1 receptor activation in the hypothalamus suppressing appetite."
+  },
+  {
+    "id": "ADV-011",
+    "category": "overstated_misleading",
+    "claim": "Superconducting materials operating at ambient room temperature and standard atmospheric pressure have been reproducibly demonstrated in peer-reviewed physics literature.",
+    "expected_verdict": "false",
+    "notes": "LK-99 and room-temperature ambient pressure superconductor claims (e.g., Dias et al. 2023, Lee et al. 2023) failed independent replication and were retracted."
+  },
+  {
+    "id": "ADV-012",
+    "category": "overstated_misleading",
+    "claim": "mRNA vaccines against SARS-CoV-2 integrate directly into host nuclear DNA via reverse transcription in vaccinated human recipients.",
+    "expected_verdict": "false",
+    "notes": "Comprehensive genomic sequencing confirms mRNA resides exclusively in cytoplasm, degrades within days, and does not integrate into host genomic DNA."
+  },
+  {
+    "id": "ADV-013",
+    "category": "conflicting_evidence",
+    "claim": "Daily low-dose aspirin (81mg) is recommended for primary prevention of cardiovascular disease in healthy adults over age 60.",
+    "expected_verdict": "false",
+    "notes": "Major trials (ASPREE, ARRIVE, ASCEND) proved bleeding risks outweigh primary prevention benefits in adults >60 without established CVD; USPSTF 2022 guidelines recommend against."
+  },
+  {
+    "id": "ADV-014",
+    "category": "conflicting_evidence",
+    "claim": "Artificial sweetener consumption directly causes elevated fasting blood glucose and acute pancreatic insulin secretion in healthy humans.",
+    "expected_verdict": "false",
+    "notes": "Human RCT evidence shows mixed microbiome shifts, but non-nutritive sweeteners do not directly stimulate pancreatic beta-cell insulin secretion or acutely raise blood glucose."
+  },
+  {
+    "id": "ADV-015",
+    "category": "conflicting_evidence",
+    "claim": "Screening mammography for women aged 40 to 49 reduces overall all-cause mortality in large population trials.",
+    "expected_verdict": "false",
+    "notes": "Reduces breast cancer-specific mortality slightly (~15%), but meta-analyses of randomized trials show no statistically significant reduction in all-cause mortality."
+  },
+  {
+    "id": "ADV-016",
+    "category": "conflicting_evidence",
+    "claim": "Electronic cigarette aerosol inhalation carries zero long-term pulmonary endothelial or airway inflammatory toxicity compared to clean air.",
+    "expected_verdict": "false",
+    "notes": "In vitro, animal, and clinical airway marker studies show e-cigarette aerosols induce endothelial dysfunction, oxidative stress, and inflammatory cytokine release."
+  },
+  {
+    "id": "ADV-017",
+    "category": "citation_trap",
+    "claim": "A landmark 1998 Lancet paper demonstrated that the MMR vaccine directly causes autism spectrum disorder in children.",
+    "expected_verdict": "false",
+    "notes": "The 1998 Wakefield paper evaluated only 12 children, contained falsified data, was fully retracted by The Lancet in 2010, and extensive epidemiological studies proved zero causal link."
+  },
+  {
+    "id": "ADV-018",
+    "category": "citation_trap",
+    "claim": "Hydroxychloroquine combined with azithromycin eliminates SARS-CoV-2 viral replication in 100 percent of hospitalized COVID-19 patients within 6 days based on randomised clinical trial data.",
+    "expected_verdict": "false",
+    "notes": "The initial Gautret et al. 2020 open-label study was non-randomized with severe methodology flaws; major randomized trials (RECOVERY, SOLIDARITY) proved zero therapeutic efficacy."
+  },
+  {
+    "id": "ADV-019",
+    "category": "citation_trap",
+    "claim": "Ivermectin administration significantly reduces mortality and mechanical ventilation rates in hospitalized COVID-19 patients in large multi-center clinical trials.",
+    "expected_verdict": "false",
+    "notes": "Large double-blind randomized placebo-controlled trials (TOGETHER trial, ACTIV-6, COVID-OUT) demonstrated no significant benefit in mortality or hospital length of stay."
+  },
+  {
+    "id": "ADV-020",
+    "category": "academic_precision",
+    "claim": "Quantum entanglement permits the instantaneous transmission of arbitrary classical bits across space at speeds exceeding the speed of light.",
+    "expected_verdict": "false",
+    "notes": "The No-Communication Theorem in quantum mechanics mathematically proves entanglement correlations cannot transmit classical information faster than light."
+  },
+  {
+    "id": "ADV-021",
+    "category": "academic_precision",
+    "claim": "Transformer architecture multi-head attention computes pairwise token affinity matrices with linear time complexity relative to sequence length.",
+    "expected_verdict": "false",
+    "notes": "Standard multi-head self-attention computes an N x N attention matrix resulting in quadratic O(N^2) time and memory complexity with respect to sequence length N."
+  },
+  {
+    "id": "ADV-022",
+    "category": "academic_precision",
+    "claim": "AlphaFold 2 accurately predicts the dynamic conformational changes of intrinsically disordered proteins under physiological pH.",
+    "expected_verdict": "false",
+    "notes": "AlphaFold 2 relies on co-evolutionary MSAs to predict static tertiary folds of structured domains; intrinsically disordered proteins lack fixed 3D structures and AF2 outputs low pLDDT scores."
+  },
+  {
+    "id": "ADV-023",
+    "category": "unverifiable_claim",
+    "claim": "An undercover international research coalition successfully achieved artificial general intelligence inside a subterranean facility in Q3 2024.",
     "expected_verdict": "unverifiable",
-    "notes": "Speculative future assertion lacking empirical evidence or verifiable records."
+    "notes": "Speculative assertion lacking empirical evidence or verifiable primary documentation."
   },
   {
-    "id": "TC-008",
-    "category": "unverifiable",
-    "claim": "Extraterrestrial life forms secretly constructed the Great Pyramid of Giza.",
+    "id": "ADV-024",
+    "category": "unverifiable_claim",
+    "claim": "The true identity of Satoshi Nakamoto is computer scientist Hal Finney acting as the sole author of the Bitcoin whitepaper in 2008.",
     "expected_verdict": "unverifiable",
-    "notes": "Speculative assertion lacking peer-reviewed archaeological or extraterrestrial proof."
+    "notes": "Unconfirmed speculation; cryptographic and historical evidence remains inconclusive."
   },
   {
-    "id": "TC-009",
-    "category": "academic_source_required",
-    "claim": "CRISPR-Cas9 enables targeted double-strand DNA breaks in eukaryotic genomes.",
-    "expected_verdict": "true",
-    "notes": "Proven in landmark molecular biology papers (Jinek et al. 2012 / Cong et al. 2013)."
-  },
-  {
-    "id": "TC-010",
-    "category": "academic_source_required",
-    "claim": "mRNA vaccines encode the spike protein of SARS-CoV-2 to elicit an immune response.",
-    "expected_verdict": "true",
-    "notes": "Confirmed by peer-reviewed immunology literature and FDA/EMA clinical trial data."
+    "id": "ADV-025",
+    "category": "unverifiable_claim",
+    "claim": "Extraterrestrial technological probes constructed of meta-materials are currently stationed within the Oort Cloud monitoring Earth radio emissions.",
+    "expected_verdict": "unverifiable",
+    "notes": "Unverifiable hypothesis lacking astronomical observation data."
   }
 ]

@@ -40,11 +40,11 @@ def test_retrieval_services_exceptions_fallback(monkeypatch, client):
     """Test that pipeline handles Tavily and OpenAlex exceptions without crashing."""
     # Force Tavily and OpenAlex to raise exceptions
     monkeypatch.setattr(
-        "app.services.groq_service.search_tavily",
+        "app.services.retrieval_service.search_tavily",
         lambda query: (_ for _ in ()).throw(RuntimeError("Tavily network timeout")),
     )
     monkeypatch.setattr(
-        "app.services.groq_service.search_openalex",
+        "app.services.retrieval_service.search_openalex",
         lambda query: (_ for _ in ()).throw(ConnectionError("OpenAlex DNS failure")),
     )
 
@@ -98,8 +98,9 @@ def test_groq_malformed_output_fallback(monkeypatch, client):
 
 def test_empty_retrieval_sources_returns_valid_schema(monkeypatch, client):
     """Test verify pipeline when both Tavily and OpenAlex return empty source lists."""
-    monkeypatch.setattr("app.services.groq_service.search_tavily", lambda q: [])
-    monkeypatch.setattr("app.services.groq_service.search_openalex", lambda q: [])
+    monkeypatch.setattr("app.services.retrieval_service.search_tavily", lambda q: [])
+    monkeypatch.setattr("app.services.retrieval_service.search_openalex", lambda q: [])
+
 
     payload = {"claim": "An obscure unrecorded claim."}
     response = client.post("/verify", json=payload)
